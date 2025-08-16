@@ -1,0 +1,5 @@
+img {
+  width: 100%;          /* Makes the image stretch to the full width of the container */
+  height: 50vh;         /* Sets the image height to 50% of the viewport height */
+  object-fit: cover;    /* Ensures the image retains its proportions while filling the space */
+}

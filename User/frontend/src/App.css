@@ -1,0 +1,60 @@
+@import url("https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap");
+
+/* Allow scrolling */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: visible;
+  overflow-y: auto; /* Enable vertical scrolling */
+  box-sizing: border-box;
+  font-size: 20px;
+  height: 100%; /* Allow full page height */
+}
+
+/* Optional: Show scrollbars */
+::-webkit-scrollbar {
+  width: 10px;
+  background: #e0e0e0; /* Light scrollbar background */
+}
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 5px;
+}
+
+body {
+  background: #fff7ea;
+}
+
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+/* Responsive adjustments for width */
+@media (max-width: 1520px) {
+  .container {
+    min-width: 100%;
+    padding: 20px;
+  }
+}
+
+/* Correct hero section height */
+.hero {
+  position: relative;
+  min-height: 100vh; /* Adjust height dynamically */
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.hero img {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Other sections remain unchanged unless needed */

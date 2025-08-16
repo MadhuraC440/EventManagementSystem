@@ -1,0 +1,89 @@
+/* Navbar.css */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    margin:15px;
+    background-color: #333; /* Navbar background color */
+    color: white; /* Text color */
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ff6347; /* Custom logo color */
+  }
+  
+  .navLinks {
+    display: flex;
+    gap: 20px;
+    transition: all 0.3s ease;
+    
+  }
+  
+  .navLinks.showmenu {
+    position: absolute;
+    top: 50px;
+    right: 0;
+    left: 0; /* Makes it full width */
+    background-color: #444;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center menu items */
+  }
+  
+  
+  .links a {
+    text-decoration: none;
+    font-size: 16px;
+    color: white;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+  
+  .links a:hover {
+    color: #ff6347; /* Hover color */
+    transform: scale(1.1); /* Slight scaling for hover effect */
+  }
+  
+  .hamburger {
+    display: none;
+    font-size: 24px;
+    color: white;
+    cursor: pointer;
+  }
+  
+  @media (max-width: 768px) {
+    .navLinks {
+      display: none;
+    }
+  
+    .navLinks.showmenu {
+      display: flex;
+    }
+  
+    .hamburger {
+      display: block;
+    }
+  }
+  .nav-item {
+    padding: 10px 15px; /* Adds spacing around the links */
+    display: inline-block; /* Ensures padding applies properly */
+    text-decoration: none; /* Removes underline */
+    color: black; /* Default text color */
+    transition: color 0.3s ease-in-out;
+  }
+  
+  .nav-item:hover {
+    color: #007bff; /* Changes color on hover */
+  }
+  
+  .active-link {
+    font-weight: bold;
+    color: #007bff; /* Highlight active link */
+  }
+  
+  
